@@ -1,0 +1,7 @@
+{
+  "name": "ANEEF - Luxury Photography",
+  "description": "A high-end, immersive digital portfolio for ANEEF photography, featuring cinematic visuals, minimalist design, and a luxury brand experience.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
